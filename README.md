@@ -7,3 +7,6 @@
 ## Fudge Brownies
 - [English](./fudge_brownies_en.md)
 - [Español](./fudge_brownies_es.md)
+
+## Chantilly Cake
+- [English](./chantilly_cake_en.md)
