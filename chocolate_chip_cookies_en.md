@@ -1,7 +1,7 @@
 # Chocolate Chip Cookies
 __Ingredients:__
 - 1 cup unsalted butter, softened
-- 1.25 cups light brown sugar
+- 1.25 cups dark brown sugar
 - 0.75 cup granulated sugar
 - 2 tsp vanilla extract
 - 2 eggs + 1 yolk
@@ -21,7 +21,7 @@ __Directions:__
 7. Add chocolate chips until it feels right
 8. Cover bowl and chill in refrigerator for 60 minutes
 9. Set oven to 350 F
-10. Place cookie dough on a baking tray with parchment paper
-11. Bake for 14 to 15 minutes, remove when edges are set, and centers look slightly under-done
-12. Let cookies sit for fifteen minutes
-13. Sprinkle a bit of sea salt on top of the cookies
+10. Place cookie dough on a baking tray with parchment paper, 12 cookies per tray
+11. Bake for 15 minutes, remove when edges are set, and centers look slightly under-done
+12. Let cookies sit for twenty minutes
+13. Sprinkle a bit of sea salt on top of the cookies (optional)

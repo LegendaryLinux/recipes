@@ -10,3 +10,7 @@
 
 ## Chantilly Cake
 - [English](./chantilly_cake_en.md)
+
+## Vanilla Cake
+- [English](./vanilla_cake_en.md)
+
